@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.germacer.painel",
+        "sha256_cert_fingerprints": ["F7:66:F8:B5:80:47:30:B9:57:F8:E3:1E:96:DC:77:CF:93:71:93:82:F8:97:80:D1:69:13:42:41:17:7F:7A:5A"]
+      }
+    }]
